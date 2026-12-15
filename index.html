@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PAT รถสไลด์ • อีซูซุ by ภัทร์ จารุภา | ช่องทางติดต่อ</title>
+    <meta
+      name="description"
+      content="ช่องทางการติดต่อ เซลคุณภัทร์ โชว์รูมอีซูซุสงวนไทยกรุงเทพ สาขาพระราม 2 จำหน่ายรถยนต์และรถบรรทุก ISUZU ป้ายแดง พร้อมรับต่อตัวถังทุกประเภท รถสไลด์ออน ตู้ทึบ ตู้เย็น รถเครน โทร 081-904-7621"
+    />
+    <meta name="theme-color" content="#0A0A0A" />
+
+    <!-- Open Graph / Social Share -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="PAT รถสไลด์ • อีซูซุ by ภัทร์ จารุภา" />
+    <meta
+      property="og:description"
+      content="จำหน่าย ISUZU ป้ายแดงทุกรุ่น (D-Max, Mu-X, รถบรรทุก 4-10 ล้อ, หัวลาก) & รับต่อตัวถังทุกประเภท โทร 081-904-7621"
+    />
+
+    <!-- Google Fonts: Kanit & Prompt -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Kanit:wght@500;600;700&family=Prompt:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <!-- Ambient Background Glow & Grid -->
+    <div class="bg-ambient" aria-hidden="true"></div>
+    <div class="bg-grid" aria-hidden="true"></div>
+
+    <main class="container">
+      <!-- Hero Profile Section -->
+      <header class="hero-card">
+        <div class="brand-avatar" id="brand-avatar">
+          <img
+            id="avatar-img"
+            class="avatar-photo"
+            src="./assets/profile.jpg"
+            alt="เซลคุณภัทร์ — โชว์รูมอีซูซุสงวนไทยกรุงเทพ สาขาพระราม 2"
+            width="104"
+            height="104"
+          />
+          <svg
+            id="avatar-fallback-svg"
+            class="truck-emblem"
+            viewBox="0 0 64 64"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            hidden
+            aria-hidden="true"
+          >
+            <!-- Flatbed Slide Truck Icon -->
+            <path
+              d="M8 40L36 32L40 38H55C56.6569 38 58 39.3431 58 41V46H53"
+              stroke="currentColor"
+              stroke-width="2.75"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M41 38V26C41 24.8954 41.8954 24 43 24H49.5C50.45 24 51.31 24.53 51.74 25.38L56 34V38"
+              stroke="currentColor"
+              stroke-width="2.75"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M11 33L27 28.5L31 32.5"
+              stroke="currentColor"
+              stroke-width="2.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              opacity="0.85"
+            />
+            <path
+              d="M6 46H17M27 46H43"
+              stroke="currentColor"
+              stroke-width="2.75"
+              stroke-linecap="round"
+            />
+            <circle cx="22" cy="46" r="5" stroke="currentColor" stroke-width="2.75" />
+            <circle cx="48" cy="46" r="5" stroke="currentColor" stroke-width="2.75" />
+            <path
+              d="M45 29H51"
+              stroke="currentColor"
+              stroke-width="2.5"
+              stroke-linecap="round"
+            />
+          </svg>
+        </div>
+
+        <div class="status-pill">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="status-text">จำหน่าย ISUZU ป้ายแดง & ต่อตัวถังครบวงจร</span>
+        </div>
+
+        <h1 id="brand-name" class="brand-name">PAT รถสไลด์ • อีซูซุ</h1>
+        <p id="sub-title" class="sub-title">เซลคุณภัทร์ • โชว์รูมอีซูซุสงวนไทยกรุงเทพ สาขาพระราม 2</p>
+
+        <div class="location-badge">
+          <svg
+            width="15"
+            height="15"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+            <circle cx="12" cy="10" r="3" />
+          </svg>
+          <span id="location-short">โชว์รูมอีซูซุสงวนไทยกรุงเทพ สาขาพระราม 2</span>
+        </div>
+
+        <p id="bio-text" class="bio-text"></p>
+      </header>
+
+      <!-- Primary Call CTA -->
+      <section class="cta-group" aria-label="โทรติดต่อเซลคุณภัทร์">
+        <a id="call-btn" class="btn-primary-call" href="tel:0819047621">
+          <span class="btn-icon-wrap" aria-hidden="true">
+            <svg
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.3"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+              />
+            </svg>
+          </span>
+          <span class="call-label">
+            <span id="call-title" class="call-title">โทรปรึกษา / สอบถามโปรโมชัน (เซลคุณภัทร์)</span>
+            <span id="phone-display" class="call-number">081-904-7621</span>
+          </span>
+          <span class="call-arrow" aria-hidden="true">→</span>
+        </a>
+
+        <button
+          id="copy-phone-btn"
+          class="btn-copy-phone"
+          type="button"
+          title="คัดลอกเบอร์โทร"
+          aria-label="คัดลอกเบอร์โทรศัพท์"
+        >
+          <svg
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.1"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+            <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+          </svg>
+          <span>คัดลอก</span>
+        </button>
+      </section>
+
+      <!-- Contact Channels Bento Grid -->
+      <section class="section-block" aria-label="ช่องทางการติดต่อและผลงาน">
+        <div class="section-header">
+          <h2 class="section-title">ช่องทางติดต่อ & ดูผลงานจริง</h2>
+          <span class="section-hint">แตะเพื่อเปิดแอป</span>
+        </div>
+
+        <div class="bento-grid">
+          <!-- Facebook Card -->
+          <a
+            id="link-facebook"
+            class="bento-card card-square card-facebook"
+            href="https://www.facebook.com/patjurapaisuzu/?locale=th_TH"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div class="card-top-row">
+              <div class="card-icon icon-facebook" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"
+                  />
+                </svg>
+              </div>
+              <span class="card-chevron" aria-hidden="true">↗</span>
+            </div>
+            <div class="card-body">
+              <span id="fb-name" class="card-title">Facebook</span>
+              <span id="fb-handle" class="card-sub">เพจ อีซูซุ by ภัทร์ จารุภา</span>
+            </div>
+          </a>
+
+          <!-- TikTok Card -->
+          <a
+            id="link-tiktok"
+            class="bento-card card-square card-tiktok"
+            href="https://www.tiktok.com/@isuzupat"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div class="card-top-row">
+              <div class="card-icon icon-tiktok" aria-hidden="true">
+                <svg width="21" height="21" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"
+                  />
+                </svg>
+              </div>
+              <span class="card-chevron" aria-hidden="true">↗</span>
+            </div>
+            <div class="card-body">
+              <span id="tiktok-name" class="card-title">TikTok</span>
+              <span id="tiktok-handle" class="card-sub">@isuzupat • รีวิวผลงาน</span>
+            </div>
+          </a>
+
+          <!-- YouTube Card -->
+          <a
+            id="link-youtube"
+            class="bento-card card-square card-youtube"
+            href="https://www.youtube.com/channel/UCBFMv6e6ejMTei-cdaPKreg"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div class="card-top-row">
+              <div class="card-icon icon-youtube" aria-hidden="true">
+                <svg width="23" height="23" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"
+                  />
+                </svg>
+              </div>
+              <span class="card-chevron" aria-hidden="true">↗</span>
+            </div>
+            <div class="card-body">
+              <span id="yt-name" class="card-title">YouTube</span>
+              <span id="yt-handle" class="card-sub">ช่อง อีซูซุbyภัทร์จารุภา</span>
+            </div>
+          </a>
+
+          <!-- LINE Card -->
+          <a
+            id="link-line"
+            class="bento-card card-square card-line"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div class="card-top-row">
+              <div class="card-icon icon-line" aria-hidden="true">
+                <svg width="23" height="23" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"
+                  />
+                </svg>
+              </div>
+              <span class="card-chevron" aria-hidden="true">↗</span>
+            </div>
+            <div class="card-body">
+              <span id="line-name" class="card-title">LINE</span>
+              <span id="line-handle" class="card-sub">แอดไลน์ขอใบเสนอราคา</span>
+            </div>
+          </a>
+
+          <!-- Google Maps Full-Width Card -->
+          <a
+            id="link-maps"
+            class="bento-card card-maps span-2"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div class="card-icon icon-maps" aria-hidden="true">
+              <svg
+                width="22"
+                height="22"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.1"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+            </div>
+            <div class="card-body">
+              <span id="maps-label" class="card-title">ดูแผนที่โชว์รูม (สาขาพระราม 2)</span>
+              <span id="address-full" class="card-sub"
+                >โชว์รูมอีซูซุสงวนไทยกรุงเทพ สาขาพระราม 2</span
+              >
+            </div>
+            <span class="card-chevron" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Service Highlights Section -->
+      <section class="section-block" aria-label="บริการหลัก">
+        <div class="section-header">
+          <h2 class="section-title">บริการหลัก</h2>
+        </div>
+        <div id="services-grid" class="services-grid"></div>
+      </section>
+
+      <!-- Utility Actions & Footer -->
+      <footer class="footer-area">
+        <div class="utility-row">
+          <button id="share-btn" class="btn-utility" type="button">
+            <svg
+              width="17"
+              height="17"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.1"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="18" cy="5" r="3" />
+              <circle cx="6" cy="12" r="3" />
+              <circle cx="18" cy="19" r="3" />
+              <line x1="8.59" x2="15.42" y1="13.51" y2="17.49" />
+              <line x1="15.41" x2="8.59" y1="6.51" y2="10.49" />
+            </svg>
+            <span>แชร์หน้านี้</span>
+          </button>
+
+          <button id="qr-btn" class="btn-utility" type="button">
+            <svg
+              width="17"
+              height="17"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.1"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <rect width="5" height="5" x="3" y="3" rx="1" />
+              <rect width="5" height="5" x="16" y="3" rx="1" />
+              <rect width="5" height="5" x="3" y="16" rx="1" />
+              <path d="M21 16h-3a2 2 0 0 0-2 2v3" />
+              <path d="M21 21v.01" />
+              <path d="M12 7v3a2 2 0 0 1-2 2H7" />
+              <path d="M3 12h.01" />
+              <path d="M12 3h.01" />
+              <path d="M12 16v.01" />
+              <path d="M16 12h1" />
+              <path d="M21 12v.01" />
+              <path d="M12 21v-1" />
+            </svg>
+            <span>QR Code</span>
+          </button>
+        </div>
+
+        <p id="footer-note" class="footer-note"></p>
+      </footer>
+    </main>
+
+    <!-- QR Code Modal -->
+    <div id="qr-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="qr-modal-title">
+      <div class="modal-card">
+        <button id="qr-close-btn" class="modal-close" type="button" aria-label="ปิดหน้าต่าง">
+          ✕
+        </button>
+        <h3 id="qr-modal-title" class="modal-title">สแกนเก็บช่องทางติดต่อ</h3>
+        <p id="qr-modal-subtitle" class="modal-subtitle">เซลคุณภัทร์ • 081-904-7621</p>
+        <div class="qr-frame">
+          <img id="qr-image" src="" alt="QR Code สำหรับหน้า Bio Link PAT รถสไลด์ อีซูซุ" width="210" height="210" />
+          <p id="qr-fallback" class="qr-fallback" hidden>ไม่สามารถโหลด QR Code ขณะออฟไลน์ได้</p>
+        </div>
+        <button id="qr-copy-url-btn" class="btn-modal-copy" type="button">
+          คัดลอกลิงก์หน้านี้
+        </button>
+      </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <script src="./config.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
