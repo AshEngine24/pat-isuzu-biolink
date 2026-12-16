@@ -22,9 +22,7 @@ const SITE_CONFIG = {
   // ที่อยู่และ Google Maps
   addressFull: "โชว์รูมอีซูซุสงวนไทยกรุงเทพ สาขาพระราม 2",
   mapsLabel: "ดูแผนที่โชว์รูม (สาขาพระราม 2)",
-  mapsUrl:
-    "https://www.google.com/maps/search/?api=1&query=" +
-    encodeURIComponent("โชว์รูมอีซูซุสงวนไทยกรุงเทพ สาขาพระราม 2"),
+  mapsUrl: "https://maps.app.goo.gl/AWBzptQ68SW27rTc8?g_st=ic",
 
   // ช่องทางโซเชียลมีเดีย
   socials: {
